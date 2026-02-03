@@ -1,0 +1,6 @@
+cigarros=int(input('Quantos cigarros você fuma por dia?'))
+anos=int(input('Há quantos anos você fuma?'))
+tempo=int(cigarros*365*anos)
+minutos=int(tempo*10)
+morte=int(minutos/1440)
+print('Dias de vida que você perdeu:',morte)

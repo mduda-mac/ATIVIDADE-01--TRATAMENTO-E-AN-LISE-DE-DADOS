@@ -1,0 +1,5 @@
+mercadoria=float(input('Digite o valor da marcadoria:'))
+desconto=float(input('Digite o percentual do desconto'))
+valordesconto=float(mercadoria*desconto/100)
+atualvalor=float(mercadoria-valordesconto)
+print('O valor da mercadoria com desconto é R$',atualvalor)

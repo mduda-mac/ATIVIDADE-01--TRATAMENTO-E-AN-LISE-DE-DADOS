@@ -1,0 +1,5 @@
+salario=float(input('Digite o valor do seu salário:'))
+aumento=float(input('Digite a porcentagem do aumento:'))
+valoraumento=float(salario*aumento/100)
+novosalario=float(salario+valoraumento)
+print('O valor do seu atual salário é R$',novosalario)
